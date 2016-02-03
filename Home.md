@@ -1,22 +1,22 @@
-# Online Automated Project Management System
+# **Online Automated Project Management System**
 
 ## The Team
-* Project Manager
+* **Project Manager**
     * Don Li
-* Business Analyst
+* **Business Analyst**
     * Andrew Li
-* Technical Writer
-    * Anthony Ng
-* Database Administrator
+* **Technical Writer**
+    * Anthony Kwok Chu Ng
+* **Database Administrator**
     * Jackee Ma
-* UI Specialist
+* **UI Specialist**
     * Wesley Sura
-* QA/Testing
+* **QA/Testing**
     * Tony Lee
     * Joshua Cullen
     * Roscef Ramos
-* Software Development
+* **Software Development**
     * Andrew Kim
     * Carlo Conti
-* System Administrator
+* **System Administrator**
     * Mary Grace Fojas

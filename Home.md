@@ -21,4 +21,4 @@
 * **System Administrator**
     * Mary Grace Fojas
 
-## Who is our client?
+## What is **Online Automated Project Management System**

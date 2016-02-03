@@ -1,20 +1,20 @@
 # Online Automated Project Management System
 
-## The Team  
-Project Manager
-	Don Li
-Business Analyst
-	Andrew Li
-Technical Writer
-	Anthony Ng
-Database Administrator
-	Jackee Ma
-UI Specialist
-	Wesley Sura
-QA/Testing
-	Tony Lee
-	Joshua Cullen
-	Roscef Ramos
+## The Team
+-Project Manager
+    -Don Li
+-Business Analyst
+    -Andrew Li
+-Technical Writer
+    -Anthony Ng
+-Database Administrator
+    -Jackee Ma
+-UI Specialist
+    -Wesley Sura
+-QA/Testing
+    -Tony Lee
+    -Joshua Cullen
+    -Roscef Ramos
 Software Development
 Andrew Kim
 	Carlo Conti

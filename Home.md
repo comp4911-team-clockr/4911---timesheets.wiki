@@ -21,4 +21,7 @@
 * **System Administrator**
     * Mary Grace Fojas
 
-## What is **Online Automated Project Management System**
+## What is Online Automated Project Management System
+It is a web system will allow users to log on through their browser and record their working hours on timesheets setup by management. These recorded hours are then used to automatically generate billable hours based on employee pay rates.
+Additionally, the system will be able to generate estimated costs based on user-generated status reports.
+

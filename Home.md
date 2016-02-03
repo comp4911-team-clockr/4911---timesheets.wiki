@@ -1,8 +1,7 @@
 # Online Automated Project Management System
 
 ## The Team
--Project Manager
-    -Don Li
+-Project Manager    -Don Li
 -Business Analyst
     -Andrew Li
 -Technical Writer

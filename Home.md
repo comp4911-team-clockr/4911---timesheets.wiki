@@ -1,6 +1,6 @@
 # Online Automated Project Management System
 
-## The Team
+## The Team  
 Project Manager
 	Don Li
 Business Analyst

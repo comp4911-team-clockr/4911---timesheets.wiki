@@ -57,6 +57,14 @@ There are several classes of users in the system:
 * Retrieve password which they have forgotten
 * The help feature which shows the functions that are available on the current page
 
+**Administrative Managerial Features**
+These features are only available to the Human Resource department and the System Administrator
+* Add a new employee to the system
+* Delete an existing employee from the system
+* Edit the information of an existing employee from the system
+* Search and view the existing employees in the system
+* Assigning employees for Line Managers(Supervisor) to use
+
 **Middle-level Managerial Features**
 These features are only available to Line Managers(Supervisor) and System Administrator 
 * Approving timesheet that were created

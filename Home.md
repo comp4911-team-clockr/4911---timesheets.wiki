@@ -75,7 +75,18 @@ These features are only available to Line Managers(Supervisor) and System Admini
 
 **Project specific Managerial Features(First-level)**
 
-These features are only available to Project Manager, Assistant to Project Manager and System Administrator
+There are two levels of project specific managerial features.
+
+These feature are only available to Project Manager and the System Administrator:
+* Creating a new project in the system
+* Editing an existing project in the system
+* Search or view an existing project in the system
+* Delete an existing project in the system
+* Creating a new work package in the system
+* Editing an existing work package in the system
+* Search or view an existing work package in the system
+
+These features are only available to Project Manager, Assistant to Project Manager and System Administrator:
 * Entering project planning information
 * Check budget for a project
 * Assigning employees for a project
@@ -86,4 +97,14 @@ These features are only available to Project Manager, Assistant to Project Manag
 * Generate comparison report of the actual and planned effort of each work package
 * Generate cost report of the hours charged to each work package in the project for the current week
 
-**Digital Signiture**
+**Basic Features**
+
+These features are available for Employees, Project Managers, Responsible Engineers and System Administrator:
+* Creating a new timesheet into the system
+* Editing an existing timesheet in the system
+* Search or view an existing timesheet in the system
+* Delete an existing timesheet in the system
+
+**Digital Signature**
+
+A digital signature is required for some of the documents since it needs to be approved by a supervisor. (Talk about how the digital signature is done)

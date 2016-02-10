@@ -1,4 +1,4 @@
-# **FAQ**
+# **Features**
 
 **Levels of Users**
 

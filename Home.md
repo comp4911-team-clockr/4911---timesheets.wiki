@@ -24,3 +24,35 @@
 ## What is Online Automated Project Management System
 It is a web system will allow users to log on through their browser and record their working hours on timesheets setup by management. These recorded hours are then used to automatically generate billable hours based on employee pay rates. Additionally, the system will be able to generate estimated costs based on user-generated status reports.
 
+## Features
+**Levels of Users**
+There are several classes of users in the system:
+* Employee
+* Project Manager
+* Line Manager(Supervisor)
+* Assistant to Project Manager
+* Human Resource
+* Responsibility Engineer
+* System Administrator
+
+*note that a user can be defined with different levels at the same time, since it corresponds to the different users he/her might be interacting with for that session.
+
+**Global Features for all types Users**
+* Login and logout of the system with their own credentials
+* Check their own or other's vacation and sick leave records (depending on their the user's )
+* Calculate overtime fees for salary based employees
+* Calculate pay grade for each employee (??)
+
+**Administrator only Features**
+* Add new users
+* Edit existing users
+* Delete existing users
+* View all existing users in the system with their credentials
+* Backup and restore existing database
+* Add new report to the system
+* Edit existing report in the system
+* Delete existing report in the system
+
+**Non-administrator Features**
+* Retrieve password which they have forgotten
+* The help 

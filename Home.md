@@ -55,4 +55,15 @@ There are several classes of users in the system:
 
 **Non-administrator Features**
 * Retrieve password which they have forgotten
-* The help 
+* The help feature which shows the functions that are available on the current page
+
+**Middle-level Managerial Features**
+These features are only available to Line Managers(Supervisor) and System Administrator 
+* Approving timesheet that were created
+* Returning timesheet for correction (??)
+
+**Project specific Managerial Features(First-level)**
+These features are only available to Project Manager, Assistant to Project Manager and System Administrator
+* Entering project planning 
+
+**Digital Signiture**

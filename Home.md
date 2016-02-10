@@ -27,5 +27,5 @@ It is a web system will allow users to log on through their browser and record t
 ## User Environment
 Employees that are registered into this system by the system administrator will be able to use this program from any computer that has a web browser in the company. They will have to enter their credentials to login into the system, then have the option to access limited features of the system according to the system administrator's predefined access level.
 
-_*look at the features section to see what are each user-level's limitation_
+_*look at the features section (in the sidebar) to see what are each user-level's limitation_
 

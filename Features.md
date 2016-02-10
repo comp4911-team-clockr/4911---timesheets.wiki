@@ -1,6 +1,6 @@
 # **Features**
 
-**Levels of Users**
+## **Levels of Users**
 
 There are several classes of users in the system:
 * Employee
@@ -12,6 +12,8 @@ There are several classes of users in the system:
 * System Administrator
 
 _*note that a user can be defined with different levels at the same time, since it corresponds to the different users he/her might be interacting with for that session._
+
+## **Features according to different Users**
 
 **Global Features for all types Users**
 * Login and logout of the system with their own credentials

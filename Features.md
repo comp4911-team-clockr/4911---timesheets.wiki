@@ -1,4 +1,5 @@
-## Features
+# **FAQ**
+
 **Levels of Users**
 
 There are several classes of users in the system:

@@ -108,3 +108,6 @@ These features are available for Employees, Project Managers, Responsible Engine
 **Digital Signature**
 
 A digital signature is required for some of the documents since it needs to be approved by a supervisor. (Talk about how the digital signature is done)
+
+## FAQ
+

@@ -64,6 +64,14 @@ These features are only available to Line Managers(Supervisor) and System Admini
 
 **Project specific Managerial Features(First-level)**
 These features are only available to Project Manager, Assistant to Project Manager and System Administrator
-* Entering project planning 
+* Entering project planning information
+* Check budget for a project
+* Assigning employees for a project
+* Assigning employees for a work package
+* Weekly report of the hours charged in each work package for the current week, month and project to date.
+* Monthly report of the planned and actual work hours of each work package on the project
+* Generate report of current earned value
+* Generate comparison report of the actual and planned effort of each work package
+* Generate cost report of the hours charged to each work package in the project for the current week
 
 **Digital Signiture**

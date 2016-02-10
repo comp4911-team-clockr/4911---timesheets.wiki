@@ -26,6 +26,7 @@ It is a web system will allow users to log on through their browser and record t
 
 ## Features
 **Levels of Users**
+
 There are several classes of users in the system:
 * Employee
 * Project Manager
@@ -35,7 +36,7 @@ There are several classes of users in the system:
 * Responsibility Engineer
 * System Administrator
 
-*note that a user can be defined with different levels at the same time, since it corresponds to the different users he/her might be interacting with for that session.
+_*note that a user can be defined with different levels at the same time, since it corresponds to the different users he/her might be interacting with for that session._
 
 **Global Features for all types Users**
 * Login and logout of the system with their own credentials
@@ -58,6 +59,7 @@ There are several classes of users in the system:
 * The help feature which shows the functions that are available on the current page
 
 **Administrative Managerial Features**
+
 These features are only available to the Human Resource department and the System Administrator
 * Add a new employee to the system
 * Delete an existing employee from the system
@@ -66,11 +68,13 @@ These features are only available to the Human Resource department and the Syste
 * Assigning employees for Line Managers(Supervisor) to use
 
 **Middle-level Managerial Features**
+
 These features are only available to Line Managers(Supervisor) and System Administrator 
 * Approving timesheet that were created
 * Returning timesheet for correction (??)
 
 **Project specific Managerial Features(First-level)**
+
 These features are only available to Project Manager, Assistant to Project Manager and System Administrator
 * Entering project planning information
 * Check budget for a project

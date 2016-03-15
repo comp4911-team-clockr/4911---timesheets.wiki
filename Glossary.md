@@ -16,6 +16,6 @@
 * **Digital Signature**
     * ASK DON
 * **Sick Days**
-    * 
+    * The number of days or hours that the employee was sick for that year.
 * **Vacation Time**
     * Days or hours per year that the employer has agreed to pay the employee while the employee is not working.
